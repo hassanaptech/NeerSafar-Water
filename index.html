@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0">
+  <title>NeerSafar Water</title>
+
+  <link href="assets/img/Logo.png" rel="icon">
+  <link href="assets/img/Logo.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header class="water-header">
+    <div class="container">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="contact-info">
+          <span><i class="fas fa-phone"></i> +92 328 1234567</span>
+          <span><i class="fas fa-envelope"></i> info@neersafar.com</span>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <img src="assets/img/Logo.png" alt="">
+        <h1 class="sitename">NeerSafar</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="agents.html">Our Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="hero-wrapper">
+          <div class="row g-4">
+
+            <div class="col-lg-7">
+              <div class="hero-content" data-aos="zoom-in" data-aos-delay="200">
+                <div class="content-header">
+                  <span class="hero-label">
+                    🚚 Delivery Charges Rs. 200 on All Water Orders
+                  </span>
+                  <h1>Pure Water for a Healthy and Happy Life</h1>
+                  <p>Neersafar brings you the promise of purity and freshness, delivering carefully handpicked and
+                    high-quality products straight to your doorstep, ensuring convenience, care, and a delightful
+                    experience every single time.</p>
+                </div>
+
+                <div class="search-container" data-aos="fade-up" data-aos-delay="300">
+                  <div class="search-header">
+                    <h3>Start Your Water Order</h3>
+                    <p>Get pure and fresh water delivered to your doorstep</p>
+                  </div>
+
+                  <form action="" class="property-search-form">
+                    <div class="search-grid">
+                      <div class="search-field">
+                        <label for="search-location" class="field-label">Delivery Location</label>
+                        <input type="text" id="search-location" name="location" placeholder="Enter your city or area"
+                          required="">
+                        <i class="bi bi-geo-alt field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-type" class="field-label">Water Type</label>
+                        <select id="search-type" name="property_type" required="">
+                          <option value="">All Types</option>
+                          <option value="bottled">Bottled Water</option>
+                          <option value="gallon">Gallon Water</option>
+                          <option value="mineral">Mineral Water</option>
+                          <option value="purified">Purified Water</option>
+                        </select>
+                        <i class="bi bi-building field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-budget" class="field-label">Price Range</label>
+                        <select id="search-budget" name="price_range" required="">
+                          <option value="">Any Price</option>
+                          <option value="0-10">Under $10</option>
+                          <option value="10-20">$10 - $20</option>
+                          <option value="20-50">$20 - $50</option>
+                          <option value="50+">Above $50</option>
+                        </select>
+                        <i class="bi bi-currency-dollar field-icon"></i>
+                      </div>
+
+                      <div class="search-field">
+                        <label for="search-rooms" class="field-label">Quantity</label>
+                        <select id="search-rooms" name="bedrooms">
+                          <option value="">Any</option>
+                          <option value="1">1 Unit</option>
+                          <option value="2">2 Unit</option>
+                          <option value="3">3 Unit</option>
+                          <option value="4">4 Unit</option>
+                          <option value="5+">5+ Unit</option>
+                        </select>
+                        <i class="bi bi-door-open field-icon"></i>
+                      </div>
+                    </div>
+
+                    <button type="submit" class="search-btn">
+                      <i class="bi bi-search"></i>
+                      <span>Find Water</span>
+                    </button>
+                  </form>
+                  <div id="searchResult"></div>
+                </div>
+
+                <div class="achievement-grid" data-aos="fade-up" data-aos-delay="400">
+                  <div class="achievement-item">
+                    <div class="achievement-number">
+                      <span data-purecounter-start="0" data-purecounter-end="1250" data-purecounter-duration="1"
+                        class="purecounter"></span>+
+                    </div>
+                    <span class="achievement-text">Litres</span>
+                  </div>
+                  <div class="achievement-item">
+                    <div class="achievement-number">
+                      <span data-purecounter-start="0" data-purecounter-end="90" data-purecounter-duration="1"
+                        class="purecounter"></span>+
+                    </div>
+                    <span class="achievement-text">Customers</span>
+                  </div>
+                  <div class="achievement-item">
+                    <div class="achievement-number">
+                      <span data-purecounter-start="0" data-purecounter-end="96" data-purecounter-duration="1"
+                        class="purecounter"></span>%
+                    </div>
+                    <span class="achievement-text">Bottles Saved</span>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Hero Content -->
+
+            <div class="col-lg-5">
+              <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+                <div class="visual-container">
+                  <div class="featured-property">
+                    <img
+                      src="https://www.maulasphalt.com/wp-content/uploads/2024/04/customer-data-distribution-centers.jpg"
+                      alt="Featured Property" class="img-fluid">
+                    <div class="property-info">
+                      <div class="property-price">NeerSafar Company</div>
+                      <div class="property-details">
+                        <span><i class="bi bi-geo-alt"></i>Karachi, Pakistan.</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="overlay-images">
+                    <div class="overlay-img overlay-1">
+                      <img
+                        src="https://gms.gumtree.co.za/v2/images/za_ads_126881822_250818_68a3450270f7b0000a066c24?size=s"
+                        alt="Interior View" class="img-fluid">
+                    </div>
+                    <div class="overlay-img overlay-2">
+                      <img
+                        src="https://st4.depositphotos.com/21607914/24411/i/1600/depositphotos_244111972-stock-photo-factory-workers-watch-bottles-yakult.jpg"
+                        alt="Exterior View" class="img-fluid">
+                    </div>
+                  </div>
+
+                  <div class="agent-card">
+                    <div class="agent-profile">
+                      <img src="assets/img/real-estate/agent-7.webp" alt="Agent Profile" class="agent-photo">
+                      <div class="agent-info">
+                        <h4>Ali Ahmed</h4>
+                        <p>Trusted Hydration Consultant</p>
+                        <div class="agent-rating">
+                          <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                          </div>
+                          <span class="rating-text">5.0 (94 reviews)</span>
+                        </div>
+                      </div>
+                    </div>
+                    <button class="contact-agent-btn">
+                      <i class="bi bi-chat-dots"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div><!-- End Hero Visual -->
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Home About Section -->
+    <section id="home-about" class="home-about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="200">
+            <div class="image-gallery">
+              <div class="primary-image">
+                <img src="https://www.maulasphalt.com/wp-content/uploads/2024/04/customer-data-distribution-centers.jpg"
+                  alt="Modern Property" class="img-fluid">
+                <div class="experience-badge">
+                  <div class="badge-content">
+                    <div class="number"><span data-purecounter-start="0" data-purecounter-end="17"
+                        data-purecounter-duration="1" class="purecounter"></span>+</div>
+                    <div class="text">Years<br>Experience</div>
+                  </div>
+                </div>
+              </div>
+              <div class="secondary-image">
+                <img
+                  src="https://bpldcassets.blob.core.windows.net/derivatives/images/commonwealth:w9505127h/image_access_800.jpg"
+                  alt="Luxury Interior" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="content">
+              <div class="section-header">
+                <span class="section-label">About Our Water Journey</span>
+                <h2>Pure Water, Healthy Life — Serving You Since 2008</h2>
+              </div>
+
+              <p>We are dedicated to providing pure, safe, and refreshing water that meets the highest quality
+                standards. Our mission is to ensure every drop delivered to your home or office brings health, trust,
+                and satisfaction.</p>
+
+              <div class="achievements-list">
+                <!-- Water Delivered -->
+                <div class="achievement-item">
+                  <div class="achievement-icon">
+                    <i class="bi bi-droplet"></i>
+                  </div>
+                  <div class="achievement-content">
+                    <h4>
+                      <span data-purecounter-start="0" data-purecounter-end="500000" data-purecounter-duration="2"
+                        class="purecounter"></span>+ Liters Delivered
+                    </h4>
+                    <p>Pure and fresh water to your doorstep</p>
+                  </div>
+                </div>
+
+                <!-- Customer Satisfaction -->
+                <div class="achievement-item">
+                  <div class="achievement-icon">
+                    <i class="bi bi-emoji-smile"></i>
+                  </div>
+                  <div class="achievement-content">
+                    <h4>
+                      <span data-purecounter-start="0" data-purecounter-end="99" data-purecounter-duration="1"
+                        class="purecounter"></span>% Customer Satisfaction
+                    </h4>
+                    <p>Happy customers trust our service</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="action-section">
+                <!-- Call to Action Button -->
+                <a href="about.html" class="btn-cta">
+                  <span>Discover Our Water Journey</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                  <div class="contact-icon">
+                    <i class="bi bi-droplet"></i>
+                  </div>
+                  <div class="contact-details">
+                    <span>Fresh Water Orders</span>
+                    <strong>📞 +92 300 1234567</strong>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+    </section><!-- /Home About Section -->
+
+    <section id="featured-properties" class="featured-properties section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Featured Water Bottle</h2>
+        <p>Pure and fresh hydration with our 6L, 12L, and 19L single water bottles — perfect for homes, offices, and
+          daily use.</p>
+
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+          <div class="col-lg-4">
+
+            <div class="properties-sidebar">
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="300">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/12L Bottle/single bottle 12l.png" alt="Modern Condo" class="img-fluid"
+                    style="width: 100%; height: auto;">
+                  <div class="sidebar-property-badge hot">Fresh Stock</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="12L-single-details.html">12L Single Water Bottle</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>Sizes: 12 Liters</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i>Mineral Water</span>
+                    <span><i class="bi bi-shield-check"></i> BPA Bottle</span>
+                    <span><i class="bi bi-house-door"></i>Home & Office</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs. 249.99</div>
+                    <a href="12L-single-details.html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="400">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/6L Bottle/single bottle 6l.png" alt="Family Home" class="img-fluid">
+                  <div class="sidebar-property-badge new">New</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="6L-single-details .html">6L Single Water Bottle</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>Sizes: 6 Liters</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i>Mineral Water</span>
+                    <span><i class="bi bi-shield-check"></i> BPA Bottle</span>
+                    <span><i class="bi bi-house-door"></i>Daily Use</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs. 149.99</div>
+                    <a href="6L-single-details .html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+          <div class="col-lg-8">
+
+            <div class="featured-property-main" data-aos="zoom-in" data-aos-delay="200">
+              <div class="property-hero">
+                <img src="assets/img/19L Bottle/single bottle 19l.png" alt="Luxury Estate" class="img-fluid">
+                <div class="property-overlay">
+                  <div class="property-badge-main premium">Best Seller</div>
+                  <div class="property-stats">
+                    <div class="stat-item">
+                      <span>💧 19 Liters</span>
+                    </div>
+                    <div class="stat-item">
+                      <span>✅ BPA Free</span>
+                    </div>
+                    <div class="stat-item">
+                      <span>🌿 100% Pure</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="property-hero-content">
+                <div class="property-header">
+                  <div class="property-info">
+                    <h2><a href="19L-single-details.html">19L Single Water Bottle</a></h2>
+                    <div class="property-address">
+                      <span>19L Single Water Bottle</span>
+                    </div>
+                  </div>
+                  <div class="property-price-main">Rs. 379.99</div>
+                </div>
+                <p class="property-description">Stay hydrated with our 19L Single Water Bottle — a trusted choice for
+                  pure, fresh, and BPA-free mineral water.
+                  Specially designed for families, offices, and daily use, this large-capacity bottle ensures you never
+                  run out of safe
+                  and refreshing drinking water.</p>
+                <div class="property-actions-main">
+                  <a href="19L-single-details.html" class="btn-primary-custom">Order Now</a>
+                  <a href="product.html" class="btn-outline-custom">See All Bottles</a>
+                  <div class="property-listing-info">
+                    <span class="listing-status for-sale">In Stock</span>
+                    <span class="listing-date">Updated Today</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+        <div class="row gy-4 mt-4">
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/1.5L Bottle/single 1.5.png" alt="Penthouse" class="img-fluid">
+                <div class="property-badge-horizontal exclusive">Exclusive</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="1.5L-single-details.html">1.5L Single Water Bottle</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Size: 1.5 liters</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> Light truck chassis</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Stainless-steel</span>
+                  <span class="feature"><i class="bi bi-truck"></i> Municipal delivery</span>
+                </div>
+                <p>Suitable for medium-scale operations, typically mounted on light truck chassis with durable steel
+                  tanks. </p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 59.99</div>
+                  <a href="1.5L-single-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="700">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/0.5L Bottle/single 0.5.png" alt="Modern Home" class="img-fluid">
+                <div class="property-badge-horizontal new">New</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="0.5L-single-details.html">0.5L Single Water Bottle</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Size: 0.5 liters</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> Household delivery</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Gardening & small shops</span>
+                  <span class="feature"><i class="bi bi-truck"></i> Temporary water supply</span>
+                </div>
+                <p>Usually made of plastic (PE) or small steel tanks. Suitable for small pickup or mini-truck chassis.
+                </p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 34.99</div>
+                  <a href="0.5L-single-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section id="featured-properties" class="featured-properties section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Featured Water Bottle Bundles</h2>
+        <p>Stay hydrated with our exclusive bundles — 0.5L, 1.5L, 6L, 12L, and 19L bottles, delivered fresh and pure
+          right to your home or office.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+
+          <div class="col-lg-8">
+
+            <div class="featured-property-main" data-aos="zoom-in" data-aos-delay="200">
+              <div class="property-hero">
+                <img src="assets/img/neeasafar water.png" alt="Luxury Estate" class="img-fluid">
+                <div class="property-overlay">
+                  <div class="property-badge-main premium">Best Seller</div>
+                  <div class="property-stats">
+                    <div class="stat-item">
+                      <span>💧 20 Liters</span>
+                    </div>
+                    <div class="stat-item">
+                      <span>✅ BPA Free</span>
+                    </div>
+                    <div class="stat-item">
+                      <span>🌿 100% Pure</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="property-hero-content">
+                <div class="property-header">
+                  <div class="property-info">
+                    <h2><a href="water-pack-details.html">Premium Mineral Water Pack</a></h2>
+                    <div class="property-address">
+                      <span>(60B-0.5L, 24B-1.5L, 12B-6L, 6B-12L, 6B-19L)</span>
+                    </div>
+                  </div>
+                  <div class="property-price-main">Rs. 8,410</div>
+                </div>
+                <p class="property-description">Pure, refreshing, and crafted for excellence — our
+                  premium mineral water pack offers natural hydration in every sip. Sourced from
+                  pristine springs and bottled with care, it delivers unmatched purity and freshness.
+                  Perfect for home, office, or events, with a variety of sizes to suit every need.</p>
+                <div class="property-actions-main">
+                  <a href="water-pack-details.html" class="btn-primary-custom">Get Your Pack</a>
+                  <a href="product.html" class="btn-outline-custom">See All Packs</a>
+                  <div class="property-listing-info">
+                    <span class="listing-status for-sale">In Shock</span>
+                    <span class="listing-date">Listed today</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-lg-4">
+
+            <div class="properties-sidebar">
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="300">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/easafar water.png" alt="Modern Condo" class="img-fluid"
+                    style="width: 100%; height: auto;">
+                  <div class="sidebar-property-badge hot">Fresh Stock</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="12L-details.html"> Eea Safar Premium Mineral Water</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>Pack: 12L * 20B</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i> Pure & Natural</span>
+                    <span><i class="bi bi-shield-check"></i> Quality Assured</span>
+                    <span><i class="bi bi-truck"></i> Fast Delivery</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs.5,500</div>
+                    <a href="12L-details.html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="400">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/easafar water 1.png" alt="Family Home" class="img-fluid">
+                  <div class="sidebar-property-badge new">New Listing</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="family-pack-details.html">Family Mineral Water Pack</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>(30B-0.5L, 30B-1.5L, 24B-6L)</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i> Pure & Natural</span>
+                    <span><i class="bi bi-shield-check"></i> Quality Assured</span>
+                    <span><i class="bi bi-truck"></i> Fast Delivery</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs. 7,890</div>
+                    <a href="family-pack-details.html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="row gy-4 mt-4">
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/shot product.png" alt="Penthouse" class="img-fluid">
+                <div class="property-badge-horizontal exclusive">Exclusive</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="1.5L-details.html">1.5L Water Pack</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Pack Sizes: 1.5L (120 B)</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> 100% Natural</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Quality Assured</span>
+                  <span class="feature"><i class="bi bi-truck"></i> Delivery Charges: Rs. 200</span>
+                </div>
+                <p>Pure and refreshing mineral water, sourced from natural springs and bottled to perfection —
+                  delivering hydration with unmatched purity and taste.</p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 9,500</div>
+                  <a href="1.5L-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="700">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/shot product 1.png" alt="Modern Home" class="img-fluid">
+                <div class="property-badge-horizontal new">New</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="0.5L-details.html"> 0.5L Water Pack</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Pack Sizes: 0.5L (240 B)</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> 100% Natural</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Quality Assured</span>
+                  <span class="feature"><i class="bi bi-truck"></i>Delivery Charges: Rs. 200</span>
+                </div>
+                <p>Award-winning mineral water with natural purity, sustainable packaging, and trusted quality standards
+                </p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 9,600</div>
+                  <a href="0.5L-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="featured-properties" class="featured-properties section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Featured Water Delivery Trucks</h2>
+        <p>Reliable water supply with our 1000L, 2000L, 3000L, and 5000L delivery trucks — clean water brought straight
+          to your doorstep.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+          <div class="col-lg-4">
+
+            <div class="properties-sidebar">
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="300">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/track_images/4000L.jpg" alt="Modern Condo" class="img-fluid"
+                    style="width: 100%; height: auto;">
+                  <div class="sidebar-property-badge hot">Fresh Stock</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="4000L-track-details.html">4000L Water Delivery Truck</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>Sizes: 4000 Liters</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i>Medium-size</span>
+                    <span><i class="bi bi-shield-check"></i>steel tank</span>
+                    <span><i class="bi bi-truck"></i>housing</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs. 68,000</div>
+                    <a href="4000L-track-details.html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="sidebar-property-card" data-aos="fade-left" data-aos-delay="400">
+                <div class="sidebar-property-image">
+                  <img src="assets/img/track_images/2000l.jpg" alt="Family Home" class="img-fluid">
+                  <div class="sidebar-property-badge new">New</div>
+                </div>
+                <div class="sidebar-property-content">
+                  <h4><a href="2000L-track-details.html">2000L Water Delivery Truck</a></h4>
+                  <div class="sidebar-location">
+                    <i class="bi bi-pin-map"></i>
+                    <span>Sizes: 2000 Liters</span>
+                  </div>
+                  <div class="sidebar-specs">
+                    <span><i class="bi bi-droplet"></i>Clean Water</span>
+                    <span><i class="bi bi-shield-check"></i> Quality Assured</span>
+                    <span><i class="bi bi-truck"></i> Fast Delivery</span>
+                  </div>
+                  <div class="sidebar-price-row">
+                    <div class="sidebar-price">Rs. 43,890</div>
+                    <a href="2000L-track-details.html" class="sidebar-btn">Order Now</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+          <div class="col-lg-8">
+
+            <div class="featured-property-main" data-aos="zoom-in" data-aos-delay="200">
+              <div class="property-hero">
+                <img src="assets/img/track_images/biggar track.png" alt="Luxury Estate" class="img-fluid">
+                <div class="property-overlay">
+                  <div class="property-badge-main premium">Fast Delivery</div>
+                  <div class="property-stats">
+                    <div class="stat-item">
+                      <span>💧 6000+ Liters Capacity</span>
+                    </div>
+                    <div class="stat-item">
+                      <span>⏱ On-Time Delivery</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="property-hero-content">
+                <div class="property-header">
+                  <div class="property-info">
+                    <h2><a href="Biggest-track-details.html">Bigger Water Delivery Truck</a></h2>
+                    <div class="property-address">
+                      <span>Size: 6,000 - 7,000 litres</span>
+                    </div>
+                  </div>
+                  <div class="property-price-main">Rs. 93,100</div>
+                </div>
+                <p class="property-description">Our **Biggar Water Delivery Truck** ensures bulk supply of fresh, clean,
+                  and pure mineral water.
+                  Designed for high-capacity needs, it delivers on time for residential, commercial, and event
+                  requirements.
+                  With professional service and uncompromised quality, hydration is just a call away.</p>
+                <div class="property-actions-main">
+                  <a href="Biggest-track-details.html" class="btn-primary-custom">Book Delivery</a>
+                  <a href="product.html" class="btn-outline-custom">See All Services</a>
+                  <div class="property-listing-info">
+                    <span class="listing-status for-sale">Available</span>
+                    <span class="listing-date">Updated Today</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+        <div class="row gy-4 mt-4">
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/track_images/shot track 2.png" alt="Penthouse" class="img-fluid">
+                <div class="property-badge-horizontal exclusive">Exclusive</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="medium-track-details.html">Light / Medium Water Bowser (Truck-mounted)</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Size: 500 liters</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> Light truck chassis</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Stainless-steel</span>
+                  <span class="feature"><i class="bi bi-truck"></i> Municipal delivery</span>
+                </div>
+                <p>Suitable for medium-scale operations, typically mounted on light truck chassis with durable steel
+                  tanks. </p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 9,200</div>
+                  <a href="medium-track-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-6" data-aos="fade-up" data-aos-delay="700">
+            <div class="property-card-horizontal">
+              <div class="property-image-horizontal">
+                <img src="assets/img/track_images/shot track 1.png" alt="Modern Home" class="img-fluid">
+                <div class="property-badge-horizontal new">New</div>
+              </div>
+              <div class="property-content-horizontal">
+                <h3><a href="small-track-details.html">Pickup-mounted Polytank / Small Water Carrier</a></h3>
+                <div class="property-location-horizontal">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Size: 200 liters</span>
+                </div>
+                <div class="property-features">
+                  <span class="feature"><i class="bi bi-droplet"></i> Household delivery</span>
+                  <span class="feature"><i class="bi bi-shield-check"></i> Gardening & small shops</span>
+                  <span class="feature"><i class="bi bi-truck"></i> Temporary water supply</span>
+                </div>
+                <p>Usually made of plastic (PE) or small steel tanks. Suitable for small pickup or mini-truck chassis.
+                </p>
+                <div class="property-footer-horizontal">
+                  <div class="property-price-horizontal">Rs. 4,800</div>
+                  <a href="small-track-details.html" class="btn-view-horizontal">Order Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Featured Services Section -->
+    <section id="featured-services" class="featured-services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Our Services</h2>
+        <p>Pure hydration solutions tailored for homes, offices, and events — delivered fresh to your doorstep.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-droplet"></i>
+              </div>
+              <div class="service-info">
+                <h3><a href="#">Water Delivery</a></h3>
+                <p>Fresh, natural mineral water delivered on time for your convenience, whether at home or the office.
+                </p>
+                <ul class="service-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> Reliable Home Delivery</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Bulk & Subscription Options</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Eco-friendly Bottles</li>
+                </ul>
+                <a href="#" class="service-link">
+                  <span>Order Now</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+              <div class="service-visual">
+                <img
+                  src="https://img.freepik.com/free-photo/delivery-man-with-clipboard-front-cargo-van-delivering-bottles-water_627829-4187.jpg?semt=ais_incoming&w=740&q=80"
+                  class="img-fluid" alt="Property Search" loading="lazy">
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <div class="service-info">
+                <h3><a href="#">Water Quality Assurance</a></h3>
+                <p>We ensure every drop of Eea Safar water meets the highest purity standards for safe and refreshing
+                  hydration.</p>
+                <ul class="service-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> Lab-tested Purity</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Mineral-rich Hydration</li>
+                  <li><i class="bi bi-check-circle-fill"></i> WHO & ISO Certified</li>
+                </ul>
+                <a href="#" class="service-link">
+                  <span>Learn More</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+              <div class="service-visual">
+                <img src="https://thumbs.dreamstime.com/b/lab-assistant-testing-water-quality-115909108.jpg"
+                  class="img-fluid" alt="Property Valuation" loading="lazy">
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="400">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-truck"></i>
+              </div>
+              <div class="service-info">
+                <h3><a href="#">Bulk Water Supply</a></h3>
+                <p>Reliable bulk water supply for businesses, events, and institutions with timely delivery and premium
+                  quality.</p>
+                <ul class="service-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> Corporate & Office Solutions</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Event & Outdoor Supply</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Flexible Subscription Plans</li>
+                </ul>
+                <a href="#" class="service-link">
+                  <span>Get Supply</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+              <div class="service-visual">
+                <img
+                  src="https://media.istockphoto.com/id/525738964/photo/delivery-man-holding-trolley-with-water-bottles.jpg?s=612x612&w=0&k=20&c=2Qmr9W0IqslTan8-L2sUJmSRp6xJVejJLkbabStVL_k="
+                  class="img-fluid" alt="Property Rental" loading="lazy">
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="500">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-recycle"></i>
+              </div>
+              <div class="service-info">
+                <h3><a href="#">Eco-Friendly Packaging</a></h3>
+                <p>We are committed to sustainability with recyclable bottles and eco-friendly packaging solutions for a
+                  greener future.</p>
+                <ul class="service-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> 100% Recyclable Bottles</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Reduced Plastic Waste</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Sustainable Practices</li>
+                </ul>
+                <a href="#" class="service-link">
+                  <span>Discover More</span>
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+              </div>
+              <div class="service-visual">
+                <img src="https://img.freepik.com/premium-photo/recycling-symbol-icon-ice_335552-2803.jpg?w=360"
+                  class="img-fluid" alt="Investment Advisory" loading="lazy">
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+      </div>
+
+    </section><!-- /Featured Services Section -->
+
+    <!-- Featured Agents Section -->
+    <section id="featured-agents" class="featured-agents section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Trusted by Brands Nationwide</h2>
+        <p>A look at the companies and partners we've proudly collaborated with over the years.</p>
+      </div><!-- End Section Title -->
+
+      <div class="slide-track">
+        <!-- **** 10 unique logos, then 10 duplicates for seamless loop **** -->
+        <div class="slide"><img src="https://1000logos.net/wp-content/uploads/2023/11/Movenpick-Logo.jpg"
+            alt="Nestlé Pure Life logo"></div>
+        <div class="slide"><img src="https://mywater.pk/images/clients/client9.png" alt="Aquafina logo"></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwNeQh5UkcbHqAi6pE4JkcANOmuDjmQpWT_A&s "
+            alt="Dasani logo"></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT83rcdTM7LDDkyIwwn5ZYAni27qtoyncDTZA&s"
+            alt="Evian logo"></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyOo67jDzoMFgSCgAE90SawHpUeST6KqkutD20Cy0NG1ZMTbK4d4x5NzCFkDki7u6mbZs&usqp=CAU"
+            alt="Fiji Water logo"></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1U8wfT-2UDzbmAqYIPv_CV1krkST692c9cw&s"
+            alt="Icelandic Glacial logo"></div>
+        <div class="slide"><img
+            src="https://d1t78adged64l7.cloudfront.net/images/profile-pics/doctors/1594635870_1584091914_coronavirus.webp?t=1605659718"
+            alt="Smartwater logo"></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmp3dgr6JOBS2DbmvXvX7R1rAealC14NwHtw&s"
+            alt="Perrier logo"></div>
+        <div class="slide"><img
+            src="https://thumbs.dreamstime.com/b/suzuki-logo-editorial-illustrative-white-background-eps-download-vector-jpeg-suzuki-logo-editorial-illustrative-white-208332947.jpg"
+            alt="Voss Water logo"></div>
+        <div class="slide"><img src="https://seeklogo.com/images/T/TBC-logo-D763A1A231-seeklogo.com.gif"
+            alt="Poland Spring logo"></div>
+
+        <!-- duplicate the same 10 again to create a seamless loop -->
+        <div class="slide"><img src="https://1000logos.net/wp-content/uploads/2023/11/Movenpick-Logo.jpg" alt=""></div>
+        <div class="slide"><img src="https://mywater.pk/images/clients/client9.png" alt=""></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwNeQh5UkcbHqAi6pE4JkcANOmuDjmQpWT_A&s" alt="">
+        </div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT83rcdTM7LDDkyIwwn5ZYAni27qtoyncDTZA&s" alt="">
+        </div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyOo67jDzoMFgSCgAE90SawHpUeST6KqkutD20Cy0NG1ZMTbK4d4x5NzCFkDki7u6mbZs&usqp=CAU"
+            alt=""></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1U8wfT-2UDzbmAqYIPv_CV1krkST692c9cw&s" alt="">
+        </div>
+        <div class="slide"><img
+            src="https://d1t78adged64l7.cloudfront.net/images/profile-pics/doctors/1594635870_1584091914_coronavirus.webp?t=1605659718"
+            alt=""></div>
+        <div class="slide"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmp3dgr6JOBS2DbmvXvX7R1rAealC14NwHtw&s" alt="">
+        </div>
+        <div class="slide"><img
+            src="https://thumbs.dreamstime.com/b/suzuki-logo-editorial-illustrative-white-background-eps-download-vector-jpeg-suzuki-logo-editorial-illustrative-white-208332947.jpg"
+            alt=""></div>
+        <div class="slide"><img src="https://seeklogo.com/images/T/TBC-logo-D763A1A231-seeklogo.com.gif" alt=""></div>
+      </div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Customer Reviews</h2>
+        <p>Our happy customers share their experiences with Eea Safar Premium Mineral Water</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="testimonial-grid">
+
+          <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="100">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-image">
+                  <img src="assets/img/Customer/female review 1.jpg" class="img-fluid" alt="Testimonial 1">
+                </div>
+                <div class="testimonial-meta">
+                  <h3>Ayesha Malik</h3>
+                  <h4>Home Customer</h4>
+                  <div class="company-logo">
+                    <i class="bi bi-house-heart-fill"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-body">
+                <i class="bi bi-chat-quote-fill quote-icon"></i>
+                <p>The water quality is excellent — fresh, pure, and delivered right on time. Highly recommended!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item featured" data-aos="zoom-in" data-aos-delay="200">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-image">
+                  <img src="assets/img/Customer/male review 1.jpg" class="img-fluid" alt="Testimonial 2">
+                </div>
+                <div class="testimonial-meta">
+                  <h3>Daniel Carter</h3>
+                  <h4>Restaurant Owner</h4>
+                  <div class="company-logo">
+                    <i class="bi bi-cup-straw"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-body">
+                <i class="bi bi-chat-quote-fill quote-icon"></i>
+                <p>We use Eea Safar water in our restaurant daily. Customers love the taste, and delivery is always
+                  reliable.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="300">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-image">
+                  <img src="assets/img/Customer/female review.webp" class="img-fluid" alt="Testimonial 3">
+                </div>
+                <div class="testimonial-meta">
+                  <h3>Sophia Reynolds</h3>
+                  <h4>Office Manager</h4>
+                  <div class="company-logo">
+                    <i class="bi bi-briefcase-fill"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-body">
+                <i class="bi bi-chat-quote-fill quote-icon"></i>
+                <p>Our office switched to Eea Safar water delivery, and the team couldn’t be happier. Healthy and
+                  refreshing!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item" data-aos="zoom-in" data-aos-delay="400">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <div class="testimonial-image">
+                  <img src="assets/img/Customer/male review.avif" class="img-fluid" alt="Testimonial 4">
+                </div>
+                <div class="testimonial-meta">
+                  <h3>Omar Khan</h3>
+                  <h4>Fitness Traine</h4>
+                  <div class="company-logo">
+                    <i class="bi bi-heart-pulse-fill"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="testimonial-body">
+                <i class="bi bi-chat-quote-fill quote-icon"></i>
+                <p>Staying hydrated is key. Eea Safar water gives me and my clients the pure quality we trust every day.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Why Choose Eea Safar?</h2>
+        <p>Pure, natural mineral water delivered fresh to your doorstep with trust and quality assurance.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="content">
+              <h3>Trusted Mineral Water for Every Need</h3>
+              <p>From homes to offices and restaurants, our water delivery ensures freshness, safety,
+                and convenience. Backed by years of trust, we prioritize your health with eco-friendly
+                packaging and timely service.</p>
+              <div class="features-list">
+                <div class="feature-item d-flex align-items-center mb-3">
+                  <div class="icon-wrapper me-3">
+                    <i class="bi bi-droplet"></i>
+                  </div>
+                  <div>
+                    <h5>100% Pure & Natural</h5>
+                    <p>Our mineral water is sourced and filtered with the highest quality standards.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item d-flex align-items-center mb-3">
+                  <div class="icon-wrapper me-3">
+                    <i class="bi bi-shield-check"></i>
+                  </div>
+                  <div>
+                    <h5>Quality Assured</h5>
+                    <p>Every bottle is sealed and tested for purity before it reaches you.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item d-flex align-items-center mb-3">
+                  <div class="icon-wrapper me-3">
+                    <i class="bi bi-truck"></i>
+                  </div>
+                  <div>
+                    <h5>On-Time Delivery</h5>
+                    <p>Reliable and fast delivery options for households, offices, and businesses.</p>
+                  </div>
+                </div>
+
+                <div class="feature-item d-flex align-items-center mb-3">
+                  <div class="icon-wrapper me-3">
+                    <i class="bi bi-recycle"></i>
+                  </div>
+                  <div>
+                    <h5>Eco-Friendly Packaging</h5>
+                    <p>Committed to sustainability with reusable and recyclable bottles.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-buttons mt-4">
+                <a href="product.html" class="btn btn-primary me-3">Order Now</a>
+                <a href="contact.html" class="btn btn-outline-primary">Contact Us</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="stats-section">
+              <div class="row gy-4">
+                <div class="col-md-6">
+                  <div class="stat-card text-center">
+                    <div class="stat-icon mb-3">
+                      <i class="bi bi-bucket"></i>
+                    </div>
+                    <div class="stat-number">
+                      <span data-purecounter-start="0" data-purecounter-end="2500" data-purecounter-duration="2"
+                        class="purecounter"></span>+
+                    </div>
+                    <div class="stat-label">Liters Delivered</div>
+                    <p>Supplying clean and refreshing water to thousands of customers daily.</p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="stat-card text-center">
+                    <div class="stat-icon mb-3">
+                      <i class="bi bi-people-fill"></i>
+                    </div>
+                    <div class="stat-number">
+                      <span data-purecounter-start="0" data-purecounter-end="98" data-purecounter-duration="2"
+                        class="purecounter"></span>%
+                    </div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                    <p>Trusted by families, offices, and businesses across the city.</p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="stat-card text-center">
+                    <div class="stat-icon mb-3">
+                      <i class="bi bi-calendar-check"></i>
+                    </div>
+                    <div class="stat-number">
+                      <span data-purecounter-start="0" data-purecounter-end="20" data-purecounter-duration="2"
+                        class="purecounter"></span>+
+                    </div>
+                    <div class="stat-label">Years Service</div>
+                    <p>A decade of delivering safe and natural drinking water to our community..</p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="stat-card text-center">
+                    <div class="stat-icon mb-3">
+                      <i class="bi bi-award-fill"></i>
+                    </div>
+                    <div class="stat-number">
+                      <span data-purecounter-start="0" data-purecounter-end="45" data-purecounter-duration="2"
+                        class="purecounter"></span>+
+                    </div>
+                    <div class="stat-label">Quality Awards</div>
+                    <p>Recognized for excellence in purity, packaging, and sustainability.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-preview mt-5">
+                <div class="testimonial-card">
+                  <div class="quote-icon mb-2">
+                    <i class="bi bi-quote"></i>
+                  </div>
+                  <p>"Eea Safar water has been a part of our family for years. Fresh taste, reliable delivery, and
+                    eco-friendly bottles — simply the best!"</p>
+                  <div class="testimonial-author d-flex align-items-center mt-3">
+                    <img
+                      src="https://livpure.com/cdn/shop/articles/4606981-scaled_0db229a3-ffd2-461e-b98f-f978211029ea-668459.jpg?v=1726726277"
+                      alt="Client" class="author-image me-3">
+                    <div>
+                      <h6>Ayesha Khanz</h6>
+                      <span>Home Customer</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+  </main>
+
+  <footer id="footer" class="footer accent-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">NeerSafar</span>
+          </a>
+          <p>NeerSafar provides pure and refreshing mineral water for homes, offices, and businesses.
+            Our mission is to deliver healthy hydration with reliable service and eco-friendly practices.</p>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="product.html">Our Products</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Water Delivery</a></li>
+            <li><a href="#">Bulk Orders</a></li>
+            <li><a href="#">Corporate Supply</a></li>
+            <li><a href="#">Subscription Plans</a></li>
+            <li><a href="#">Eco-Friendly Bottles</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contact Us</h4>
+          <p>Plot #15, Industrial Area</p>
+          <p>Lahore,Islamabad and Karachi.</p>
+          <p>Pakistan</p>
+          <p class="mt-4"><strong>Phone:</strong> <span>+92 300 1234567</span></p>
+          <p><strong>Email:</strong> <span>support@neersafar.com</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">NeerSafar</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed with 💧 by <a href="https://bootstrapmade.com/"> NeerSafar Team</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
