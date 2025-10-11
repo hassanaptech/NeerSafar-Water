@@ -345,22 +345,26 @@
               <!-- Contact Form -->
               <div class="contact-form-card mb-4" data-aos="fade-up" data-aos-delay="450">
                 <h4>Place Your Water Order</h4>
-                <form id="waterOrderForm" action="forms/order.php" method="post" class="php-email-form">
+                <form id="waterOrderForm" action="forms/ordar.php" method="post" class="php-email-form">
                   <div class="row">
-                    <div class="col-12 mb-3">
-                      <input type="text" class="form-control" placeholder="Full Name" required>
+                    <div class="col-1">
+                      <input type="hidden" id="Userid" name="Userid" class="form-control" placeholder="Full Name"
+                        required>
                     </div>
                     <div class="col-12 mb-3">
-                      <input type="email" class="form-control" placeholder="Email Address" required>
+                      <input type="text" id="name" class="form-control" placeholder="Full Name" required>
                     </div>
                     <div class="col-12 mb-3">
-                      <input type="tel" class="form-control" placeholder="Phone Number" required>
+                      <input type="email" id="email" class="form-control" placeholder="Email Address" required>
                     </div>
                     <div class="col-12 mb-3">
-                      <input type="text" class="form-control" placeholder="Delivery Address" required>
+                      <input type="tel" id="phone" class="form-control" placeholder="Phone Number" required>
                     </div>
                     <div class="col-12 mb-3">
-                      <select name="water_type" class="form-select" required>
+                      <input type="text" id="address" class="form-control" placeholder="Delivery Address" required>
+                    </div>
+                    <div class="col-12 mb-3">
+                      <select name="water_type" id="water_type" class="form-select" required>
                         <option value="">Select Water Type</option>
                         <option value="Bottled">0.5L Bottle</option>
                         <option value="Gallon">1.5L Bottle</option>
@@ -369,7 +373,7 @@
                       </select>
                     </div>
                     <div class="col-12 mb-3">
-                      <select name="quantity" class="form-select" required>
+                      <select name="quantity" id="quantity" class="form-select" required>
                         <option value="">Select Quantity</option>
                         <option value="1">1 Unit</option>
                         <option value="2">2 Units</option>
@@ -379,14 +383,15 @@
                       </select>
                     </div>
                     <div class="col-12 mb-3">
-                      <textarea name="message" class="form-control" rows="4"
+                      <textarea id="message" name="message" class="form-control" rows="4"
                         placeholder="Special instructions (optional)..."></textarea>
                     </div>
                   </div>
 
-                  <button type="submit" class="btn btn-primary w-100">Place Order</button>
+                  <button type="submit" name="btnAdd" class="btn btn-primary w-100">Place Order</button>
                   <div class="text-center mt-3">
-                    <a href="orders.html" class="btn btn-view1 w-100"><i class="fa-solid fa-table-list"></i> View All Orders</a>
+                    <a href="orders.html" class="btn btn-view1 w-100"><i class="fa-solid fa-table-list"></i> View All
+                      Orders</a>
                   </div>
                 </form>
               </div>
